@@ -1,6 +1,6 @@
 module github.com/jadolg/ipinfo
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/chromedp/chromedp v0.24.1
